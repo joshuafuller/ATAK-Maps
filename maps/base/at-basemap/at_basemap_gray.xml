@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Source: https://basemap.at (CC BY 4.0, attribution: basemap.at) -->
+<customMapSource>
+    <name>AT Basemap Gray</name>
+    <minZoom>2</minZoom>
+    <maxZoom>20</maxZoom>
+    <tileType>png</tileType>
+    <tileUpdate>0</tileUpdate>
+    <url>https://mapsneu.wien.gv.at/basemap/bmapgrau/normal/google3857/{$z}/{$y}/{$x}.png</url>
+    <backgroundColor>#FFFFFF</backgroundColor>
+</customMapSource>

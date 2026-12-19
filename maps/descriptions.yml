@@ -38,6 +38,10 @@ esri-esri-usa-topo:
 esri-esri-topo:
   category: Topographic
   text: "Esri World Topographic — roads, terrain, boundaries and labels, global."
+grg-grg-at-basemap-labels:
+  test_point: [48.2082, 16.3738]
+  category: Overlay
+  text: "basemap.at labels, roads and borders as a transparent overlay, Austria."
 grg-grg-fema-flood:
   test_point: [29.7604, -95.3698]
   category: Overlay
@@ -113,6 +117,26 @@ pl-geoportal-pl-ortho:
   test_point: [52.2297, 21.0122]
   category: Satellite
   text: "Polish Geoportal orthophoto — high-resolution aerial imagery, Poland."
+at-basemap-at-basemap-color:
+  test_point: [48.2082, 16.3738]
+  category: Street
+  text: "basemap.at (colour): official Austrian government basemap."
+at-basemap-at-basemap-gray:
+  test_point: [48.2082, 16.3738]
+  category: Street
+  text: "basemap.at (grayscale): muted Austrian basemap, good under overlays."
+at-basemap-at-basemap-ortho:
+  test_point: [48.2082, 16.3738]
+  category: Satellite
+  text: "basemap.at orthophoto, 30 cm resolution, Austria."
+at-basemap-at-basemap-terrain:
+  test_point: [48.2082, 16.3738]
+  category: Topographic
+  text: "basemap.at terrain hillshade (Gelände, DTM), Austria, data to z17."
+at-basemap-at-basemap-surface:
+  test_point: [48.2082, 16.3738]
+  category: Topographic
+  text: "basemap.at surface hillshade (Oberfläche, DSM incl. buildings and vegetation), Austria, data to z17."
 de-basemap-de-basemap-color:
   test_point: [52.5163, 13.3777]
   category: Street

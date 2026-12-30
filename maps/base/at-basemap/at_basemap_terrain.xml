@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Source: https://basemap.at (CC BY 4.0, attribution: basemap.at) -->
+<customMapSource>
+    <name>AT Basemap Terrain</name>
+    <minZoom>2</minZoom>
+    <maxZoom>17</maxZoom>
+    <tileType>jpg</tileType>
+    <tileUpdate>0</tileUpdate>
+    <url>https://mapsneu.wien.gv.at/basemap/bmapgelaende/grau/google3857/{$z}/{$y}/{$x}.jpeg</url>
+    <backgroundColor>#FFFFFF</backgroundColor>
+</customMapSource>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customMapSource>
+    <!-- Place in <storage>/atak/grg/. basemap.at overlay: labels, roads and borders on transparent PNG (CC BY 4.0, attribution: basemap.at). -->
+    <name>+ AT Basemap Labels</name>
+    <minZoom>2</minZoom>
+    <maxZoom>20</maxZoom>
+    <tileType>png</tileType>
+    <tileUpdate>0</tileUpdate>
+    <url>https://mapsneu.wien.gv.at/basemap/bmapoverlay/normal/google3857/{$z}/{$y}/{$x}.png</url>
+    <backgroundColor>#000000</backgroundColor>
+</customMapSource>
